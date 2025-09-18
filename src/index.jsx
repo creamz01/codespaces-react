@@ -5,12 +5,14 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import Hello from './Hello';
 import List from './List';
+import Bmi from './Bmi';
+import Home from './Home';
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <List/>
+    <App/>
   </React.StrictMode>
 );
 
